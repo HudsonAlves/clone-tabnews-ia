@@ -1,0 +1,20 @@
+# clone-tabnews-ia
+
+Repositório privado no GitHub: `HudsonAlves/clone-tabnews-ia` (branch principal: `main`).
+
+## Stack
+
+- Next.js 16 com React 19
+- App Router (diretório `app/`). Não usar `pages/`.
+- JavaScript (sem TypeScript)
+- Dependências com versões fixadas no `package.json` (instalar com `--save-exact`)
+
+## Comandos
+
+- `npm run dev` — servidor de desenvolvimento (porta 3000)
+- `npm run build` — build de produção
+- `npm run start` — serve o build de produção
+
+## Convenções
+
+- Escrever textos, commits e comunicação em português.
