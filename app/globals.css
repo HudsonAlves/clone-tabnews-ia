@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #222;
+  background: #fafafa;
+}
+
+ul.eventos {
+  list-style: none;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+ul.eventos > li {
+  margin-bottom: 1.25rem;
+}
+
+ul.eventos ul,
+ul.eventos ol {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style-position: inside;
+}
+
+ul.eventos ul {
+  list-style: none;
+}
