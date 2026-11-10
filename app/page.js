@@ -6,7 +6,7 @@ async function buscarTotalDeConteudos() {
   try {
     const resposta = await fetch(
       `${TABNEWS_URL}/api/v1/contents?page=1&per_page=1&strategy=new`,
-      { cache: "no-store" },
+      { next: { revalidate: 60 } },
     );
 
     if (!resposta.ok) return null;
