@@ -14,6 +14,9 @@ Repositório privado no GitHub: `HudsonAlves/clone-tabnews-ia` (branch principal
 - `npm run dev` — servidor de desenvolvimento (porta 3000)
 - `npm run build` — build de produção
 - `npm run start` — serve o build de produção
+- `npm run lint` — verifica o código com o ESLint
+- `npm run format` — formata os arquivos com o Prettier
+- `npm run format:check` — verifica se os arquivos estão formatados com o Prettier
 
 ## Convenções
 
