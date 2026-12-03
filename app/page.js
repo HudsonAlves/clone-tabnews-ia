@@ -27,7 +27,7 @@ export default async function Home() {
   const total = await buscarTotalDeConteudos();
 
   return (
-    <main className="em-construcao">
+    <main className="em-construcao" className="erro-proposital">
       <Confete />
       <h1>Em construção</h1>
       <p>
