@@ -21,3 +21,4 @@ Repositório privado no GitHub: `HudsonAlves/clone-tabnews-ia` (branch principal
 ## Convenções
 
 - Escrever textos, commits e comunicação em português.
+- Hook de pre-commit (Husky + lint-staged) roda o ESLint e o Prettier nos arquivos em stage. Avisos do ESLint também bloqueiam o commit (`--max-warnings=0`).
