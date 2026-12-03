@@ -1,6 +1,6 @@
 import Confete from "./confete";
 
-const TABNEWS_URL = "https://www.tabnews.com.br";
+const TABNEWS_URL =    'https://www.tabnews.com.br'
 
 async function buscarTotalDeConteudos() {
   try {
