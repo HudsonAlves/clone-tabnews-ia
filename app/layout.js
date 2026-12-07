@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "TabNews — Em construção",
+  title: "TabNews — Página quebrada",
 };
 
 export default function RootLayout({ children }) {
